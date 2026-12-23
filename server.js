@@ -4,6 +4,7 @@ const employees = [
   { id: 1, name: "Ajay", department: "DevOps" },
   { id: 2, name: "Rahul", department: "Development" },
   { id: 3, name: "Vijay", department: "Testing" }
+  { id: 4, name: "Amit", department: "Cloud Engineer" }
 ];
 
 const server = http.createServer((req, res) => {
